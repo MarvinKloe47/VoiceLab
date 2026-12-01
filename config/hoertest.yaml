@@ -1,0 +1,22 @@
+- id: 01-morgen
+  situation: Morgendliche Begrüßung
+  text: Guten Morgen. Der erste Termin beginnt um neun. Soll ich Ihnen die wichtigsten Punkte zusammenfassen?
+- id: 02-analyse
+  situation: Technische Systemanalyse
+  text: Die Systemanalyse ist abgeschlossen. Drei Dienste antworten normal. Die erhöhte Latenz tritt nur beim Schreiben auf das Sicherungslaufwerk auf.
+- id: 03-warnung
+  situation: Kritische Systemwarnung
+  text: Achtung. Der Kühlkreislauf ist ausgefallen. Bitte stoppen Sie den laufenden Prozess und warten Sie auf meine Bestätigung.
+- id: 04-unterhaltung
+  situation: Normale Unterhaltung
+  text: Natürlich. Wir können das auch morgen in Ruhe besprechen. Möchten Sie vorher noch einen Kaffee?
+- id: 05-humor
+  situation: Trockener britischer Humor
+  text: Der Neustart hat das Problem verschoben. Immerhin ist das System jetzt sehr konsequent darin, an einer anderen Stelle zu scheitern.
+- id: 06-erklaerung
+  situation: Längere technische Erklärung
+  text: Die Prüfsumme wird beim Versand berechnet und am Ziel erneut überprüft. Stimmen die Werte überein, kann der Empfänger die Nachricht weiterverarbeiten. Bei einer Abweichung wird nur der betroffene Datenblock erneut übertragen. So bleibt der Ablauf auch bei einer instabilen Verbindung zuverlässig, ohne den gesamten Datensatz noch einmal zu senden.
+- id: 07-fachbegriffe
+  situation: Deutsche und englische Fachbegriffe
+  text: Bitte prüfen Sie zuerst den TLS-Handshake im Debug-Log und starten Sie anschließend den Health Check für das Sicherungslaufwerk.
+
